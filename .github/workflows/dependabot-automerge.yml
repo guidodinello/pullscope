@@ -52,7 +52,7 @@ jobs:
               if: env.APP_ID != ''
               uses: actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510 # v3.3.0
               with:
-                  app-id: ${{ env.APP_ID }}
+                  client-id: ${{ env.APP_ID }}
                   private-key: ${{ secrets.AUTOMERGE_APP_PRIVATE_KEY }}
                   # Only what `gh pr merge --auto --squash` needs; without these the token
                   # inherits every permission of the installation.
